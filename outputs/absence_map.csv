@@ -1,0 +1,6 @@
+committee,narrative,mentions,n_hearings,observed_rate,expected_rate,underrepresentation
+Energy and Commerce,innovationFunding,3.0,1.0,3.0,3.0,0.0
+Energy and Commerce,patientHarm,2.0,1.0,2.0,2.0,0.0
+Energy and Commerce,marketFreedom,1.0,1.0,1.0,1.0,0.0
+Finance,patientHarm,2.0,1.0,2.0,2.0,0.0
+Finance,middlemenOpacity,3.0,1.0,3.0,3.0,0.0

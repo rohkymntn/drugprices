@@ -1,0 +1,20 @@
+{
+  "record_count": 3,
+  "missing_normalized_fields": {
+    "hearing_id": 0,
+    "title": 0,
+    "date": 0,
+    "committee": 0,
+    "chamber": 0,
+    "speaker": 0,
+    "speaker_affiliation": 0,
+    "speaker_role": 0,
+    "text": 0
+  },
+  "observed_years": [
+    2010,
+    2019,
+    2023
+  ],
+  "original_keys_sample": []
+}

@@ -1,0 +1,12 @@
+hearing_id,narrative,phrase,count,stance,evidence_cues,dismissive_cues
+h1,innovationFunding,stifling innovation,1,critical,0,0
+h1,innovationFunding,r and d investment,1,critical,0,0
+h1,innovationFunding,future cures,1,critical,0,0
+h1,patientHarm,patients cannot afford,1,critical,0,0
+h1,patientHarm,out of pocket burden,1,critical,0,0
+h1,marketFreedom,government price setting,1,critical,0,0
+h2,patientHarm,rationing medicine,1,neutral,1,0
+h2,patientHarm,financial toxicity,1,neutral,1,0
+h2,middlemenOpacity,pharmacy benefit managers,1,neutral,1,0
+h2,middlemenOpacity,opaque supply chain,1,neutral,1,0
+h2,middlemenOpacity,spread pricing,1,neutral,1,0

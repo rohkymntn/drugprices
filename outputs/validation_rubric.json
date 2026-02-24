@@ -1,0 +1,11 @@
+{
+  "instructions": [
+    "Read each excerpt and assign narrative_gold and stance_gold.",
+    "Use narrative labels from the codebook; leave blank only if no label applies.",
+    "Use stance_gold in {supportive, critical, neutral}."
+  ],
+  "quality_controls": [
+    "Double-code 10 percent of segments for reliability.",
+    "Resolve disagreements before scoring automated labels."
+  ]
+}

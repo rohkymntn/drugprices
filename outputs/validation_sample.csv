@@ -1,0 +1,12 @@
+segment_id,hearing_id,narrative_pred,stance_pred,text_excerpt,narrative_gold,stance_gold
+seg_00000,h1,innovationFunding,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00001,h1,innovationFunding,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00002,h1,innovationFunding,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00003,h1,patientHarm,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00004,h1,patientHarm,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00005,h2,patientHarm,neutral,Patients are rationing medicine and face financial toxicity. Data show pharmacy benefit managers and spread pricing create opaque supply chain effects.,,
+seg_00006,h2,patientHarm,neutral,Patients are rationing medicine and face financial toxicity. Data show pharmacy benefit managers and spread pricing create opaque supply chain effects.,,
+seg_00007,h1,marketFreedom,critical,"We oppose government price setting because it may be stifling innovation. Our R and D investment supports future cures. However, patients cannot afford high out of pocket burden.",,
+seg_00008,h2,middlemenOpacity,neutral,Patients are rationing medicine and face financial toxicity. Data show pharmacy benefit managers and spread pricing create opaque supply chain effects.,,
+seg_00009,h2,middlemenOpacity,neutral,Patients are rationing medicine and face financial toxicity. Data show pharmacy benefit managers and spread pricing create opaque supply chain effects.,,
+seg_00010,h2,middlemenOpacity,neutral,Patients are rationing medicine and face financial toxicity. Data show pharmacy benefit managers and spread pricing create opaque supply chain effects.,,
